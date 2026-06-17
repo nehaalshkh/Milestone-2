@@ -1,0 +1,13 @@
+student_id,student_name,program,course,credits,grade,semester,online
+1,Ava Johnson,Data Analytics,Database Systems,3,91,Spring 2026,Yes
+2,Noah Smith,Computer Science,Python Programming,4,87,Spring 2026,No
+3,Mia Chen,Information Systems,Data Visualization,3,94,Fall 2025,Yes
+4,Liam Patel,Data Analytics,Statistics,4,82,Fall 2025,No
+5,Sophia Garcia,Computer Science,Web Development,3,89,Spring 2026,Yes
+6,Ethan Brown,Information Systems,Database Systems,3,78,Summer 2025,No
+7,Isabella Martinez,Data Analytics,Python Programming,4,96,Spring 2026,Yes
+8,Lucas Wilson,Computer Science,Statistics,4,74,Fall 2025,No
+9,Amelia Davis,Information Systems,Data Visualization,3,88,Spring 2026,Yes
+10,Mason Taylor,Data Analytics,Web Development,3,85,Summer 2025,No
+11,Harper Anderson,Computer Science,Database Systems,3,92,Fall 2025,Yes
+12,James Thomas,Information Systems,Python Programming,4,80,Spring 2026,No
